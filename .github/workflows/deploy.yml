@@ -70,8 +70,3 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
-      - name: Ping Google Search Console
-        run: |
-          curl -s "https://www.google.com/ping?sitemap=https://alec.today/sitemap.xml" -o /dev/null
-          echo "Sitemap pinged: https://alec.today/sitemap.xml"
