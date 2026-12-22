@@ -2,8 +2,6 @@
 
 Static landing hub for `alec.today`, linking to the satellite sites (`date.alec.today`, `hire.alec.today`, `raminta.coach`). Hosted on GitHub Pages.
 
-See `AGENT.md` for the longer architecture notes (MVC split, cookie strategy, layout rules).
-
 ## Stack
 - Vanilla HTML, CSS and JS. No bundler, no `package.json`, no tests.
 - CI-only tooling (Node 20): puppeteer (prerender), terser and clean-css-cli (minify), Lighthouse CI.
